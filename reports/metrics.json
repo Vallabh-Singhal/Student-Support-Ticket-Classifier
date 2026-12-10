@@ -1,0 +1,73 @@
+{
+  "naive_bayes_baseline": {
+    "accuracy": 0.9830508474576272,
+    "macro_f1": 0.98380355276907,
+    "confusion_matrix": [
+      [
+        14,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        14,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        14,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        16
+      ]
+    ],
+    "n_errors_on_test_set": 1
+  },
+  "logistic_regression": {
+    "accuracy": 0.9830508474576272,
+    "macro_f1": 0.98380355276907,
+    "confusion_matrix": [
+      [
+        14,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        14,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        14,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        16
+      ]
+    ],
+    "n_errors_on_test_set": 1
+  },
+  "label_order": [
+    "academics",
+    "hostel",
+    "technical_support",
+    "administration"
+  ],
+  "test_set_size": 59,
+  "train_set_size": 175,
+  "active_model": "naive_bayes_baseline"
+}

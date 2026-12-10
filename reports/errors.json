@@ -1,0 +1,18 @@
+{
+  "naive_bayes_baseline": [
+    {
+      "text": "I need a bonafide certificate but the portal to request one is not loading.",
+      "true_label": "technical_support",
+      "predicted_label": "administration",
+      "confidence": 0.599
+    }
+  ],
+  "logistic_regression": [
+    {
+      "text": "I need a bonafide certificate but the portal to request one is not loading.",
+      "true_label": "technical_support",
+      "predicted_label": "administration",
+      "confidence": 0.498
+    }
+  ]
+}
